@@ -1,5 +1,5 @@
 {
   "version": "2.3",
   "changelog": "Thay đổi cách quản lý bản quyền",
-  "download_url": "https://tkktool.vn/update/tkk-center/tkk_center.rbz"
+  "download_url": "https://tkktool.vn/update/tkk_center.rbz"
 }
