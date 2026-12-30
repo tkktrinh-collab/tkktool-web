@@ -3,70 +3,70 @@
     "id": "tkk-center",
     "name": "TKK Center",
     "version": "2.3",
-    "version_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-center/version.json",
-    "download_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-center/tkk_center.rbz"
+    "version_url": "https://tkktool.vn/update/tkk-center/version.json",
+    "download_url": "https://tkktool.vn/update/tkk-center/tkk_center.rbz"
   },
   {
     "id": "tkk-dim",
     "name": "TKK Dim",
     "version": "1.0",
-    "version_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-dim/version.json",
-    "download_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-dim/tkk_dim.rbz"
+    "version_url": "https://tkktool.vn/update/tkk-dim/version.json",
+    "download_url": "https://tkktool.vn/update/tkk-dim/tkk_dim.rbz"
   },
   {
     "id": "tkk-export-1click",
     "name": "TKK Export 1CLICK",
     "version": "1.0",
-    "version_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-export-1click/version.json",
-    "download_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-export-1click/tkk_export_1click.rbz"
+    "version_url": "https://tkktool.vn/update/tkk-export-1click/version.json",
+    "download_url": "https://tkktool.vn/update/tkk-export-1click/tkk_export_1click.rbz"
   },
   {
     "id": "tkk-export-pro",
     "name": "TKK Export Pro",
     "version": "2.5",
-    "version_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-export-pro/version.json",
-    "download_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-export-pro/tkk_export_pro.rbz"
+    "version_url": "https://tkktool.vn/update/tkk-export-pro/version.json",
+    "download_url": "https://tkktool.vn/update/tkk-export-pro/tkk_export_pro.rbz"
   },
   {
     "id": "tkk-lego",
     "name": "TKK Lego",
     "version": "1.0",
-    "version_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-lego/version.json",
-    "download_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-lego/tkk_lego.rbz"
+    "version_url": "https://tkktool.vn/update/tkk-lego/version.json",
+    "download_url": "https://tkktool.vn/update/tkk-lego/tkk_lego.rbz"
   },
   {
     "id": "tkk-paint",
     "name": "TKK Paint",
     "version": "1.0",
-    "version_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-paint/version.json",
-    "download_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-paint/tkk_paint.rbz"
+    "version_url": "https://tkktool.vn/update/tkk-paint/version.json",
+    "download_url": "https://tkktool.vn/update/tkk-paint/tkk_paint.rbz"
   },
   {
     "id": "tkk-reset",
     "name": "TKK Reset",
     "version": "1.0",
-    "version_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-reset/version.json",
-    "download_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-reset/tkk_reset.rbz"
+    "version_url": "https://tkktool.vn/update/tkk-reset/version.json",
+    "download_url": "https://tkktool.vn/update/tkk-reset/tkk_reset.rbz"
   },
   {
     "id": "tkk-solid-cut",
     "name": "TKK Solid Cut",
     "version": "1.0",
-    "version_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-solid-cut/version.json",
-    "download_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-solid-cut/tkk_solid_cut.rbz"
+    "version_url": "https://tkktool.vn/update/tkk-solid-cut/version.json",
+    "download_url": "https://tkktool.vn/update/tkk-solid-cut/tkk_solid_cut.rbz"
   },
   {
     "id": "tkk-stretch",
     "name": "TKK Stretch",
     "version": "1.0",
-    "version_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-stretch/version.json",
-    "download_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-stretch/tkk_stretch.rbz"
+    "version_url": "https://tkktool.vn/update/tkk-stretch/version.json",
+    "download_url": "https://tkktool.vn/update/tkk-stretch/tkk_stretch.rbz"
   },
   {
     "id": "tkk-tools",
     "name": "TKK Tools",
     "version": "1.0",
-    "version_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-tools/version.json",
-    "download_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-tools/tkk_tools.rbz"
+    "version_url": "https://tkktool.vn/update/tkk-tools/version.json",
+    "download_url": "https://tkktool.vn/update/tkk-tools/tkk_tools.rbz"
   }
 ]

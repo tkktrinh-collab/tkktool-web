@@ -12,7 +12,7 @@ Nội dung version.json:
 {
   "version": "2.3",
   "changelog": "Thay đổi cách quản lý bản quyền",
-  "download_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-center/tkk_center.rbz"
+  "download_url": "https://tkktool.vn/update/tkk-center/tkk_center.rbz"
 }
 ```
 Khi có tên miền TKKTool.vn, chỉ cần đổi phần đầu của download_url.
