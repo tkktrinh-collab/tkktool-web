@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="TKKTool.vn – Tool SketchUp, AutoCAD và ứng dụng điện thoại cho kiến trúc, nội thất, CNC.">
+<link rel="icon" href="img/tkk-center.svg">
+<title>TKKTool.vn</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a storefront for TKK tools
+   IDEA a tool shelf: every tool is one large icon tile with its facts underneath
+   PICTURE the tool icons themselves, large; the TKK Interior cover in the hero
+   COLOUR one charcoal ground #2a2c30 everywhere, cards #323539, TKK gold #f4c20d for names, red #d7262f for buy
+   TYPE Be Vietnam Pro 800 display + Be Vietnam Pro text
+   LAYOUT laptop: hero title left, cover right; tool tiles 4 across; phone: 1-2 across */
+:root{color-scheme:dark;--bg:#2a2c30;--card:#323539;--line:#45494f;--ink:#f1f2f3;--mut:#b4b8bd;--gold:#f4c20d;--red:#d7262f;--free:#3ccf84}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.in{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:12px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+header .in{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo img{width:44px;height:44px}
+.logo b{font-weight:800;font-size:20px;letter-spacing:-.02em}
+.logo b i{font-style:normal;color:var(--gold)}
+.logo small{display:block;font-size:13px;color:var(--mut);line-height:1.2}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:15px;font-weight:500;padding:8px 12px;border-radius:8px;color:#dcdfe2}
+nav a:hover{background:var(--card);color:#fff}
+.hero .in{display:grid;gap:28px}
+.hero .txt{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.hero .lead{margin:0 0 16px}
+.hero .stats{margin:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+h1{font-size:clamp(38px,5.2vw,62px);line-height:1.05;letter-spacing:-.02em;font-weight:800;margin:0 0 16px}
+.lead{font-size:18px;color:var(--mut);max-width:34em;margin:0 0 24px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid var(--line);cursor:pointer;font-family:inherit;white-space:nowrap;background:transparent;color:var(--ink)}
+.btn:hover{border-color:var(--gold)}
+.btn.pri{background:var(--red);border-color:var(--red);color:#fff}
+.btn.pri:hover{background:#b81f27}
+.stats{display:flex;gap:28px;margin-top:28px;flex-wrap:wrap}
+.stats div{font-size:14px;color:var(--mut)}
+.stats b{display:block;font-size:28px;color:var(--gold);font-weight:800;line-height:1.1}
+.cover{width:100%;aspect-ratio:1122/575;border-radius:16px;display:block;box-shadow:0 20px 40px rgba(0,0,0,.4)}
+.banner{position:relative}
+.ov{margin-top:20px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+@media(min-width:900px){.ov{position:absolute;left:4.5%;top:56%;margin:0;flex-direction:column;align-items:flex-start;gap:22px}.ov .stats div{color:#4a5160}.ov .stats b{color:#1c3f9e}.ov .btn.zl{background:#fff;color:#1c3f9e;border-color:#c5cde0}}
+.sec{text-align:center;margin-bottom:28px}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.1;letter-spacing:-.01em;margin:0 0 8px;font-weight:800;text-transform:uppercase}
+.sub{color:var(--mut);margin:0 auto;max-width:40em}
+.tabs{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.tabs a{text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px;border:1px solid var(--line)}
+.tabs a:hover{border-color:var(--gold);color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;overflow:hidden}
+.art{position:relative;aspect-ratio:1.15;display:grid;place-items:center;border-bottom:1px solid var(--line);padding:18px}
+.art img{width:66%;max-width:190px;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
+.art .ph{width:60%;aspect-ratio:1;border-radius:22%;border:2px dashed var(--line);display:grid;place-items:center;color:var(--mut);font-size:14px;text-align:center;padding:10px}
+.badge{position:absolute;top:14px;left:14px;background:var(--gold);color:#1a1a1a;font-size:12px;font-weight:800;padding:3px 8px;border-radius:4px;text-transform:uppercase}
+.badge.red{background:var(--red);color:#fff}
+.info{padding:20px 22px 0;display:flex;flex-direction:column;gap:6px;flex:1}
+.info h3{margin:0;color:var(--gold);font-size:22px;line-height:1.2;letter-spacing:-.01em}
+.what{font-weight:700;font-size:15px}
+.meta{font-size:14px;color:var(--mut)}
+.pr{margin:6px 0 0;font-weight:800;font-size:16px}
+.pr2{margin:0;font-size:15px}
+.fr{color:var(--free);font-weight:800;margin-top:6px}
+.more{font-size:14px;color:var(--mut);border-top:1px dashed var(--line);margin-top:8px;padding-top:8px}
+.act{margin:auto 22px 0;padding:14px 0 18px;border-top:1px solid var(--line);margin-top:16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.act a,.act button{font:800 14px "Be Vietnam Pro",sans-serif;letter-spacing:.04em;text-transform:uppercase;background:none;border:0;color:var(--ink);padding:6px 0;cursor:pointer;text-decoration:none;min-height:32px}
+.act a:hover,.act button:hover{color:var(--gold)}
+.act .buy{color:var(--red)}
+.note{font-size:14px;color:var(--mut);border:1px dashed var(--line);border-radius:10px;padding:10px 14px;margin:0 auto 24px;max-width:46em;text-align:center}
+.policy{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.policy div{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--card)}
+.policy b{display:block;font-size:17px;color:var(--gold)}
+.policy span{color:var(--mut);font-size:15px}
+.line{border-top:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.two h2{text-transform:none}
+.steps{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start}
+.steps span{width:36px;height:36px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:800}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+label{display:block;font-size:15px;font-weight:600;margin:12px 0 6px}
+input{width:100%;font:16px "Be Vietnam Pro",system-ui,sans-serif;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.msg{font-size:14px;margin-top:12px;color:var(--free)}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:20px}
+.cbox{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:18px;text-decoration:none;display:block}
+.cbox:hover{border-color:var(--gold)}
+.cbox small{display:block;color:var(--mut);font-size:14px}
+.cbox b{font-size:19px}
+.brand{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:28px}
+.brand img{width:200px;border-radius:10px}
+.brand p{margin:0;color:var(--mut);max-width:36em}
+footer{color:var(--mut);font-size:14px;padding-block:22px;border-top:1px solid var(--line)}
+footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:860px){.hero .in{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
+@media(max-width:600px){nav a{padding:6px 8px;font-size:14px}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}.info{padding:14px 14px 0}.info h3{font-size:18px}.act{margin-inline:14px}.pr,.pr2{font-size:14px}}
+.ung{padding-left:0;padding-right:0;padding-block:20px 28px}
+.ung .sec{margin-bottom:12px}
+.ung h2{font-size:18px;color:var(--mut);letter-spacing:.04em}
+.mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.track{display:flex;gap:12px;width:max-content;animation:mq 40s linear infinite}
+.mq:hover .track{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(calc(-50% - 6px))}}
+.ud{margin:0;width:clamp(180px,20vw,240px);aspect-ratio:16/10;border-radius:10px;overflow:hidden;position:relative;background:#1c3f9e;border:1px solid var(--line);flex:none}
+.ud>img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.ud:hover>img{transform:scale(1.06)}
+.ud figcaption{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 7px;background:linear-gradient(transparent,rgba(16,30,80,.92));color:#fff;font-weight:800;text-transform:uppercase;font-size:12px;letter-spacing:.02em;text-align:center}
+@media(prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;justify-content:center;width:auto;padding-inline:16px}.track [aria-hidden]{display:none}}
+.ti{position:absolute;top:6px;right:6px;display:flex;gap:4px}
+.ti img{width:30px;height:30px;filter:drop-shadow(0 2px 4px rgba(0,0,0,.5))}
+
+.card .art{cursor:pointer}
+.ver{font-size:13px;color:var(--mut)}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);padding:0;width:min(640px,calc(100vw - 32px));max-height:calc(100vh - 40px)}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.dl{padding:24px;display:grid;gap:12px}
+.dl-top{display:flex;gap:18px;align-items:center}
+.dl-top img{width:96px;height:96px;object-fit:contain;flex:none}
+.dl h3{margin:0;color:var(--gold);font-size:26px;line-height:1.15}
+.dl p{margin:0}
+.dl .desc{white-space:pre-line;color:#dcdfe2}
+.dl .pt{width:100%;border-collapse:collapse;font-size:15px}
+.dl .pt td{padding:6px 8px;border-top:1px solid var(--line)}
+.dl .pt td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+.x{position:absolute;top:10px;right:12px;background:none;border:0;color:var(--mut);font-size:26px;cursor:pointer;min-width:44px;min-height:44px}
+#quan-tri[hidden]{display:none}
+.adm{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start}
+.adm h2{text-transform:none;font-size:30px}
+.tbl{display:grid;gap:8px;margin-top:14px}
+.trow{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.trow img{width:44px;height:44px;object-fit:contain}
+.trow b{display:block}
+.trow small{color:var(--mut)}
+.trow.off{opacity:.5}
+.rb{display:flex;gap:6px;flex-wrap:wrap}
+.sb{font:600 14px "Be Vietnam Pro",sans-serif;padding:7px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;min-height:36px}
+.sb:hover{border-color:var(--gold)}
+.sb.dg{color:#ff8a8f}
+.frm{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.frm h3{margin:0 0 6px;font-size:22px}
+.f2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px}
+.frm label{margin:10px 0 4px;font-size:14px}
+.frm input,.frm select,.frm textarea{width:100%;font:16px "Be Vietnam Pro",system-ui,sans-serif;padding:10px 11px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.frm textarea{min-height:110px;resize:vertical}
+.nm{display:flex;gap:8px}
+.nm input{flex:1}
+.ai{background:linear-gradient(90deg,#f4c20d,#ffdd57);color:#1a1a1a;border:0;font-weight:800;white-space:nowrap}
+.ai:hover{filter:brightness(1.05)}
+.icn{display:flex;gap:12px;align-items:center}
+.icn img{width:64px;height:64px;object-fit:contain;background:var(--bg);border-radius:12px;border:1px solid var(--line)}
+.hint{font-size:13px;color:var(--mut);margin:4px 0 0}
+.st{font-size:14px;min-height:20px;margin-top:10px}
+.prev{position:sticky;top:90px}
+.prev .card{max-width:300px}
+.ok{color:var(--free)}.er{color:#ff8a8f}
+@media(max-width:900px){.adm{grid-template-columns:1fr}.prev{position:static}}
+@media(max-width:600px){.f2{grid-template-columns:1fr}.trow{grid-template-columns:44px minmax(0,1fr)}.rb{grid-column:1/-1}}
+.drop{display:grid;gap:4px;place-items:center;text-align:center;margin-top:16px;padding:26px 16px;border:2px dashed var(--gold);border-radius:14px;background:rgba(244,194,13,.06);cursor:pointer}
+.drop b{font-size:20px;color:var(--gold)}
+.drop span{color:var(--mut);font-size:14px;max-width:34em}
+.drop.over{background:rgba(244,194,13,.18)}
+.auto{display:flex;gap:8px;align-items:center;font-weight:500;font-size:14px;margin:10px 0 0}
+.auto input{width:18px;height:18px}
+
+/* Thẻ tool gọn kiểu danh sách */
+.grid{grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px}
+.card{border-radius:18px;background:var(--card)}
+.card .art{aspect-ratio:auto;height:180px;padding:16px;background:radial-gradient(circle at 50% 55%,#3b4a7a 0,#2c3350 45%,#26293a 100%);border-bottom:1px solid var(--line);cursor:pointer;overflow:hidden}
+.card .art img{width:130px;height:130px;max-width:none}
+.rib{position:absolute;top:18px;left:-40px;width:150px;transform:rotate(-45deg);background:var(--gold);color:#1a1a1a;font-size:12px;font-weight:800;text-align:center;padding:5px 0;text-transform:uppercase;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.rib.red{background:var(--red);color:#fff}
+.card .info{padding:16px 20px 0;gap:6px}
+.nr{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.nr h3{margin:0;font-size:22px;color:var(--ink);cursor:pointer;line-height:1.2}
+.vp{flex:none;font:600 14px ui-monospace,Consolas,monospace;color:var(--gold);background:#24262b;border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.d2{margin:0;color:var(--mut);font-size:15px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.9em}
+.pl{margin:4px 0 0;font-weight:800;font-size:18px;color:var(--gold)}
+.card.free .pl{color:var(--free)}
+.ex{font-weight:600;font-size:14px;color:var(--mut)}
+.b3{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:8px;padding:14px 20px 18px}
+.b3 .b{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--ink);font:700 15px "Be Vietnam Pro",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+.b3 .b:hover{border-color:var(--gold)}
+.b3 .dlb{background:var(--red);border-color:var(--red);color:#fff}
+.b3 .gb{color:var(--gold);border-color:#5a4c1e}
+header nav{gap:0}
+@media(max-width:600px){
+ .grid{grid-template-columns:1fr;gap:14px}
+ header .in{gap:8px}
+ header nav{width:100%;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:4px}
+ header nav a{text-align:center;padding:12px 2px;font-size:14px;border-radius:0}
+ .card .art{height:150px}.card .art img{width:110px;height:110px}
+ .nr h3{font-size:20px}
+ .b3{padding:12px 14px 16px}.b3 .b{font-size:14px}
+ .card .info{padding:14px 14px 0}
+ .policy{grid-template-columns:1fr}
+}
+header.band{padding-block:12px}
+.rib{top:24px;left:-52px;width:190px;font-size:11px}
+.ex{display:block;font-size:13px;margin-top:2px;color:var(--gold);opacity:.85}
+@media(max-width:600px){.band{padding-block:24px}header.band{padding-block:10px 0}.d2{min-height:0}.hero .stats b{font-size:22px}.sec{margin-bottom:16px}}
+.flist{max-width:860px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.fr2{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 16px;border-top:1px solid var(--line)}
+.fr2:first-child{border-top:0}
+.fr2>img{width:48px;height:48px;object-fit:contain;cursor:pointer}
+.fr2 .t{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}
+.fr2 .t b{font-size:17px;cursor:pointer}
+.fr2 .t small{font:600 12px ui-monospace,Consolas,monospace;color:var(--mut)}
+.fr2 .bd{font-size:11px;font-weight:800;text-transform:uppercase;padding:2px 7px;border-radius:999px;background:rgba(244,194,13,.15);color:var(--gold)}
+.fr2 .bd.red{background:rgba(215,38,47,.2);color:#ff8a8f}
+.fr2 p{margin:2px 0 0;font-size:14px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fr2 .r{display:flex;align-items:center;gap:10px}
+.fr2 .r span{color:var(--free);font-weight:700;font-size:14px;white-space:nowrap}
+.fr2 .r a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 14px;border-radius:10px;background:var(--red);color:#fff;font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
+@media(max-width:600px){.fr2{grid-template-columns:42px minmax(0,1fr) auto;gap:10px;padding:10px 12px}.fr2>img{width:42px;height:42px}.fr2 .r span{display:none}.fr2 .r a{padding:0 12px}}
+</style>
+
+</head>
+<body>
+<header class="band"><div class="in">
+  <a class="logo" href="#trang-chu">
+    <img src="img/tkk-center.svg" alt="Logo TKK Center">
+    <span><b>TKK<i>Tool</i>.vn</b><small>Tool 4 SketchUp &amp; Smartphone</small></span>
+  </a>
+  <nav><a href="#tool-su">Tool 4 SU</a><a href="#mien-phi">Miễn phí</a><a href="#tool-phone">Điện thoại</a><a href="#lien-he">Liên hệ</a></nav>
+</div></header>
+
+<section class="hero band" id="trang-chu"><div class="in">
+  <h1 class="sr">TKK AutoTool 4SU: tool cho Kiến trúc &amp; Nội thất</h1>
+  <div class="banner">
+    <img class="cover" src="img/hero-4su.jpg" alt="TKK AutoTool 4SU, tự động hóa thông minh">
+    <div class="ov">
+      <div class="btns"><a class="btn pri" href="#tool-su">Xem Tool 4 SU</a><a class="btn zl" href="https://zalo.me/0972432199">Zalo: 0972 432 199</a></div>
+      <div class="stats"><div><b id="nSu">0</b>Tool 4 SU</div><div><b id="nPh">0</b>Tool 4 Smartphone</div><div><b id="nFree">0</b>tool miễn phí</div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band line ung" id="ung-dung"><div class="in">
+  <div class="sec"><h2>Ứng dụng thực tế</h2></div>
+</div>
+<div class="mq"><div class="track"><figure class="ud"><img src="img/ud-kien-truc.jpg" alt="Công trình kiến trúc"><span class="ti"><img src="img/tkk-export-pro.svg" alt=""><img src="img/tkk-dim.svg" alt=""><img src="img/tkk-solid-cut.svg" alt=""></span><figcaption>Công trình kiến trúc</figcaption></figure><figure class="ud"><img src="img/ud-noi-that.jpg" alt="Công trình nội thất"><span class="ti"><img src="img/tkk-lego.svg" alt=""><img src="img/tkk-paint.svg" alt=""><img src="img/tkk-stretch.svg" alt=""></span><figcaption>Công trình nội thất</figcaption></figure><figure class="ud"><img src="img/ud-cnc.jpg" alt="Công trình CNC &amp; sản xuất"><span class="ti"><img src="img/tkk-export-1click.svg" alt=""><img src="img/tkk-tools.svg" alt=""><img src="img/tkk-center.svg" alt=""></span><figcaption>Công trình CNC &amp; sản xuất</figcaption></figure><figure class="ud" aria-hidden="true"><img src="img/ud-kien-truc.jpg" alt="Công trình kiến trúc"><span class="ti"><img src="img/tkk-export-pro.svg" alt=""><img src="img/tkk-dim.svg" alt=""><img src="img/tkk-solid-cut.svg" alt=""></span><figcaption>Công trình kiến trúc</figcaption></figure><figure class="ud" aria-hidden="true"><img src="img/ud-noi-that.jpg" alt="Công trình nội thất"><span class="ti"><img src="img/tkk-lego.svg" alt=""><img src="img/tkk-paint.svg" alt=""><img src="img/tkk-stretch.svg" alt=""></span><figcaption>Công trình nội thất</figcaption></figure><figure class="ud" aria-hidden="true"><img src="img/ud-cnc.jpg" alt="Công trình CNC &amp; sản xuất"><span class="ti"><img src="img/tkk-export-1click.svg" alt=""><img src="img/tkk-tools.svg" alt=""><img src="img/tkk-center.svg" alt=""></span><figcaption>Công trình CNC &amp; sản xuất</figcaption></figure><figure class="ud" aria-hidden="true"><img src="img/ud-kien-truc.jpg" alt="Công trình kiến trúc"><span class="ti"><img src="img/tkk-export-pro.svg" alt=""><img src="img/tkk-dim.svg" alt=""><img src="img/tkk-solid-cut.svg" alt=""></span><figcaption>Công trình kiến trúc</figcaption></figure><figure class="ud" aria-hidden="true"><img src="img/ud-noi-that.jpg" alt="Công trình nội thất"><span class="ti"><img src="img/tkk-lego.svg" alt=""><img src="img/tkk-paint.svg" alt=""><img src="img/tkk-stretch.svg" alt=""></span><figcaption>Công trình nội thất</figcaption></figure><figure class="ud" aria-hidden="true"><img src="img/ud-cnc.jpg" alt="Công trình CNC &amp; sản xuất"><span class="ti"><img src="img/tkk-export-1click.svg" alt=""><img src="img/tkk-tools.svg" alt=""><img src="img/tkk-center.svg" alt=""></span><figcaption>Công trình CNC &amp; sản xuất</figcaption></figure><figure class="ud" aria-hidden="true"><img src="img/ud-kien-truc.jpg" alt="Công trình kiến trúc"><span class="ti"><img src="img/tkk-export-pro.svg" alt=""><img src="img/tkk-dim.svg" alt=""><img src="img/tkk-solid-cut.svg" alt=""></span><figcaption>Công trình kiến trúc</figcaption></figure><figure class="ud" aria-hidden="true"><img src="img/ud-noi-that.jpg" alt="Công trình nội thất"><span class="ti"><img src="img/tkk-lego.svg" alt=""><img src="img/tkk-paint.svg" alt=""><img src="img/tkk-stretch.svg" alt=""></span><figcaption>Công trình nội thất</figcaption></figure><figure class="ud" aria-hidden="true"><img src="img/ud-cnc.jpg" alt="Công trình CNC &amp; sản xuất"><span class="ti"><img src="img/tkk-export-1click.svg" alt=""><img src="img/tkk-tools.svg" alt=""><img src="img/tkk-center.svg" alt=""></span><figcaption>Công trình CNC &amp; sản xuất</figcaption></figure></div></div>
+</section>
+
+<section class="band line" id="tool-su"><div class="in">
+  <div class="sec"><h2>Tool 4 SU</h2><p class="sub">Plugin .rbz cho SketchUp. Bản trả phí nhận file và KEY qua Zalo.</p></div>
+  <div class="grid" id="gSu"></div>
+  <div class="policy">
+    <div><b>Máy thứ 2: giảm 50%</b><span>Mua thêm cho máy thứ 2 chỉ bằng nửa giá máy đầu.</span></div>
+    <div><b>Máy thứ 3: chỉ 40%</b><span>Máy thứ 3 tính bằng 40% giá máy đầu.</span></div>
+    <div><b>Combo tặng 1 máy Pro</b><span>Mua Combo được tặng thêm 1 máy dùng bản Export Pro.</span></div>
+  </div>
+</div></section>
+
+<section class="band line" id="mien-phi"><div class="in">
+  <div class="sec"><h2>Tool miễn phí</h2><p class="sub">Tải về dùng ngay</p></div>
+  <div class="flist" id="gFree"></div>
+</div></section>
+
+<section class="band line" id="tool-phone"><div class="in">
+  <div class="sec"><h2>Tool 4 Smartphone</h2><p class="sub">Ứng dụng TKK trên điện thoại.</p></div>
+  <div class="grid" id="gPh"></div>
+</div></section>
+
+<section class="band line" id="kich-hoat"><div class="in two">
+  <div>
+    <h2>Đổi máy, giữ nguyên KEY</h2>
+    <p class="sub" style="margin:0">Mỗi KEY dùng trên một máy. Khi đổi máy, gỡ kích hoạt máy cũ rồi nhập lại KEY trên máy mới.</p>
+    <ol class="steps">
+      <li><span>1</span><div>Mở SketchUp trên máy cũ, vào menu Extensions → TKK → Thông tin KEY.</div></li>
+      <li><span>2</span><div>Nhập KEY vào ô bên cạnh và bấm Gỡ kích hoạt.</div></li>
+      <li><span>3</span><div>Cài tool trên máy mới và nhập lại KEY như lần đầu.</div></li>
+    </ol>
+  </div>
+  <form class="box" id="unbind">
+    <h3 style="margin:0 0 4px;font-size:20px">Gỡ kích hoạt</h3>
+    <p style="margin:0;color:var(--mut);font-size:15px">Gỡ máy cũ để chuyển KEY sang máy mới.</p>
+    <label for="key">KEY kích hoạt</label>
+    <input id="key" placeholder="VD: TKK-XXXX-XXXX-XXXX" autocomplete="off">
+    <div style="margin-top:14px"><button class="btn pri" type="submit">Gỡ kích hoạt</button></div>
+    <div class="msg" id="msg" hidden></div>
+  </form>
+</div></section>
+
+<section class="band line" id="lien-he"><div class="in">
+  <h2 style="text-transform:none">Cần tư vấn hoặc mua tool?</h2>
+  <p class="sub" style="margin:0">Nhắn Zalo là nhanh nhất: 0972 432 199.</p>
+  <div class="cgrid">
+    <a class="cbox" href="https://zalo.me/0972432199"><small>Zalo mua tool</small><b>0972 432 199</b></a>
+    <a class="cbox" href="tel:0972432199"><small>Điện thoại</small><b>0972 432 199</b></a>
+    <a class="cbox" href="https://zalo.me/g/qbtmom6sd7dgkqu5mfck"><small>Nhóm Zalo</small><b>Cộng đồng TKK Tool</b></a>
+    <a class="cbox" href="https://www.facebook.com/share/1CTewQW5R8/"><small>Facebook</small><b>Kiến trúc nội thất TKK</b></a>
+  </div>
+  <div class="brand"><img src="img/logo-interior.jpg" alt="TKK Interior, Kiến trúc nội thất TKK"><p>TKKTool.vn là bộ công cụ do Kiến trúc nội thất TKK phát triển từ chính công việc thiết kế và thi công nội thất hằng ngày.</p></div>
+</div></section>
+
+
+<section class="band line" id="quan-tri" hidden><div class="in">
+  <div class="adm">
+    <div>
+      <h2>Quản trị tool</h2>
+      <p class="sub" style="margin:0" id="admMsg">Đang kiểm tra quyền...</p>
+      <div id="admBox" hidden>
+        <label class="drop" id="drop" for="fPkg"><input type="file" id="fPkg" accept=".rbz,.zip,.json" hidden><b>⬆ Thả file .rbz vào đây</b><span>hoặc bấm để chọn file. Web tự đọc tên, phiên bản, mô tả, icon trong file và điền sẵn mọi thứ.</span></label>
+        <label class="auto"><input type="checkbox" id="autoPub"> Đăng luôn sau khi đọc file (không cần bấm thêm)</label>
+        <div class="btns" style="margin-top:14px"><button class="btn pri" type="button" id="bNew">+ Nhập tay</button><a class="btn" href="#trang-chu">Xem trang web</a></div>
+        <div class="tbl" id="tbl"></div>
+      </div>
+    </div>
+    <div id="frmWrap" hidden>
+      <form class="frm" id="frm" autocomplete="off">
+        <h3 id="fTitle">Tool mới</h3>
+        <label for="fName">Tên tool</label>
+        <div class="nm"><input id="fName" placeholder="VD: TKK_stair" required><button type="button" class="sb ai" id="bAI">✨ AI tạo nội dung</button></div>
+        <p class="hint">Gõ tên rồi bấm AI để điền sẵn mọi ô bên dưới. Sau đó sửa lại nếu cần.</p>
+        <div class="f2">
+          <div><label for="fCat">Mục</label><select id="fCat"><option value="su">Tool 4 SU</option><option value="phone">Tool 4 Smartphone</option></select></div>
+          <div><label for="fVer">Phiên bản</label><input id="fVer" placeholder="1.0.0"></div>
+        </div>
+        <label for="fSub">Chức năng ngắn (hiện dưới tên)</label><input id="fSub" placeholder="VD: Dựng cầu thang tự động">
+        <label for="fDesc">Nội dung giới thiệu</label><textarea id="fDesc" placeholder="Mô tả tính năng, cách dùng..."></textarea>
+        <div class="f2">
+          <div><label for="fReq">Yêu cầu</label><input id="fReq" placeholder="SketchUp 2021+"></div>
+          <div><label for="fBadge">Nhãn</label><select id="fBadge"><option value="">Không</option><option>Mới</option><option>Hot</option><option>Đề xuất</option><option>Tiết kiệm nhất</option><option>Mới cập nhật</option></select></div>
+        </div>
+        <div class="f2">
+          <div><label for="fY">Giá 1 năm (đ)</label><input id="fY" inputmode="numeric" placeholder="Để trống = Miễn phí"></div>
+          <div><label for="fL">Giá vĩnh viễn (đ)</label><input id="fL" inputmode="numeric" placeholder="VD: 290000"></div>
+        </div>
+        <label for="fExtra">Ưu đãi thêm</label><input id="fExtra" placeholder="VD: Tặng thêm 1 máy bản Pro">
+        <label for="fVideo">Link video hướng dẫn (YouTube...)</label><input id="fVideo" placeholder="https://youtube.com/...">
+        <label for="fDl">Link tải file (Google Drive...)</label><input id="fDl" placeholder="https://... (để trống = nhắn Zalo)">
+        <label>Ảnh / icon</label>
+        <div class="icn"><img id="fIconPrev" alt=""><div><input type="file" id="fIcon" accept="image/*"><p class="hint">Không chọn ảnh thì web tự tạo icon theo tên.</p></div></div>
+        <div class="btns" style="margin-top:16px"><button class="btn pri" type="submit">Đăng lên web</button><button class="btn" type="button" id="bCancel">Hủy</button></div>
+        <div class="st" id="fSt"></div>
+      </form>
+      <div class="prev" id="prevWrap" hidden><p class="sub" style="margin:20px 0 8px;text-align:left">Xem trước thẻ tool:</p><div id="prev"></div></div>
+    </div>
+  </div>
+</div></section>
+<dialog id="dlg"><button class="x" type="button" id="dX" aria-label="Đóng">×</button><div class="dl" id="dBody"></div></dialog>
+
+<footer class="band"><div class="in"><span>© 2026 TKKTool.vn · Kiến trúc nội thất TKK</span><span><a href="#quan-tri">Quản trị</a> · <a href="#trang-chu">Lên đầu trang</a></span></div></footer>
+
+<script src="app.js"></script>
+</body>
+</html>

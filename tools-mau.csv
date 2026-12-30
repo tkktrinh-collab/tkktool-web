@@ -1,0 +1,13 @@
+﻿id,name,cat,sub,desc,version,req,icon,y,l,badge,extra,video,dl,order,hidden
+tkk-export-pro,TKK Export Pro,su,"Xuất Layout, CAD, PDF","Tự động nhận model, tạo bản vẽ, xuất file và kê vật liệu sang Layout. Quy trình SketchUp → AutoCAD → Layout → PDF chỉ với 1 click.",2.5,SketchUp 2021+,img/tkk-export-pro.svg,200000,390000,Đề xuất,,,,10,
+tkk-export-1click,TKK Export 1CLICK,su,Xuất file chỉ với một cú nhấp,,1.0,SketchUp 2021+,img/tkk-export-1click.svg,150000,290000,,,,,20,
+tkk-lego,TKK Lego,su,Công cụ Lego cho SketchUp,,1.0,SketchUp 2021+,img/tkk-lego.svg,100000,150000,,,,,30,
+combo-tkk,Combo TKK,su,Export 1CLICK + Export Pro + Lego,"Trọn bộ 3 tool trả phí, kèm 1 máy dùng bản Export Pro miễn phí.",,SketchUp 2021+,img/tkk-center.svg,300000,650000,Tiết kiệm nhất,Tặng thêm 1 máy bản Pro,,,40,
+tkk-dim,TKK Dim,su,Ghi kích thước nhanh,,1.0,SketchUp 2021+,img/tkk-dim.svg,,,Mới,,,,50,
+tkk-stretch,TKK Stretch,su,Kéo giãn đối tượng theo một phía,,1.0,SketchUp 2021+,img/tkk-stretch.svg,,,Mới,,,,60,
+tkk-solid-cut,TKK Solid Cut,su,Cắt khối solid nhanh,,1.0,SketchUp 2021+,img/tkk-solid-cut.svg,,,,,,,70,
+tkk-paint,TKK Paint,su,Tô vật liệu nhanh,,1.0,SketchUp 2021+,img/tkk-paint.svg,,,,,,,80,
+tkk-reset,TKK Reset,su,Đưa đối tượng về trạng thái ban đầu,,1.0,SketchUp 2021+,img/tkk-reset.svg,,,,,,,90,
+tkk-tools,TKK Tools,su,Thanh công cụ TKK,,1.0,SketchUp 2021+,img/tkk-tools.svg,,,,,,,100,
+tkk-do-nha,TKK Đo Nhà,phone,Đo đạc nhà trên điện thoại,,1.0,Android,,,,,,,,200,
+tkk-hen-gio-ngu,TKK Hẹn Giờ Ngủ,phone,"Hẹn giờ tắt nhạc, video khi ngủ",,1.0,Android,,,,,,,,210,
