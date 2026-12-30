@@ -1,0 +1,65 @@
+[
+  {
+    "id": "tkk-export-pro",
+    "name": "TKK Export Pro",
+    "version": "2.5",
+    "json": "update/tkk-export-pro/version.json",
+    "file": "update/tkk-export-pro/TKK_EXPORT_PRO.rbz"
+  },
+  {
+    "id": "tkk-export-1click",
+    "name": "TKK Export 1CLICK",
+    "version": "1.0",
+    "json": "update/tkk-export-1click/version.json",
+    "file": "update/tkk-export-1click/TKK_EXPORT_1CLICK.rbz"
+  },
+  {
+    "id": "tkk-lego",
+    "name": "TKK Lego",
+    "version": "1.0",
+    "json": "update/tkk-lego/version.json",
+    "file": "update/tkk-lego/TKK_LEGO.rbz"
+  },
+  {
+    "id": "tkk-dim",
+    "name": "TKK Dim",
+    "version": "1.0",
+    "json": "update/tkk-dim/version.json",
+    "file": "update/tkk-dim/TKK_DIM.rbz"
+  },
+  {
+    "id": "tkk-stretch",
+    "name": "TKK Stretch",
+    "version": "1.0",
+    "json": "update/tkk-stretch/version.json",
+    "file": "update/tkk-stretch/TKK_STRETCH.rbz"
+  },
+  {
+    "id": "tkk-solid-cut",
+    "name": "TKK Solid Cut",
+    "version": "1.0",
+    "json": "update/tkk-solid-cut/version.json",
+    "file": "update/tkk-solid-cut/TKK_SOLID_CUT.rbz"
+  },
+  {
+    "id": "tkk-paint",
+    "name": "TKK Paint",
+    "version": "1.0",
+    "json": "update/tkk-paint/version.json",
+    "file": "update/tkk-paint/TKK_PAINT.rbz"
+  },
+  {
+    "id": "tkk-reset",
+    "name": "TKK Reset",
+    "version": "1.0",
+    "json": "update/tkk-reset/version.json",
+    "file": "update/tkk-reset/TKK_RESET.rbz"
+  },
+  {
+    "id": "tkk-tools",
+    "name": "TKK Tools",
+    "version": "1.0",
+    "json": "update/tkk-tools/version.json",
+    "file": "update/tkk-tools/TKK_TOOLS.rbz"
+  }
+]

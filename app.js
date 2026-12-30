@@ -157,9 +157,12 @@ async function loadSheet(){if(!SHEET_CSV)return;try{const res=await fetch(SHEET_
  const list=rows.map((r,i)=>{const o={};head.forEach((h,j)=>{const v=(r[j]||'').trim();if(v!=='')o[h]=v});o.y=+String(o.y||'').replace(/[^\d]/g,'')||0;o.l=+String(o.l||'').replace(/[^\d]/g,'')||0;o.order=+o.order||(i+1)*10;o.hidden=/^(x|1|true|ẩn|an|có)$/i.test(o.hidden||'');if(o.cat!=='phone')o.cat='su';if(!o.id&&o.name)o.id=slug(o.name);return o}).filter(o=>o.name);
  if(list.length){tools=list;render()}}catch(e){}}
 
+// Đọc thư mục update/<id>/version.json (file tải cố định cho tool tự cập nhật)
+async function loadUpdates(){const base=new URL('update/',location.href);await Promise.all(tools.map(async t=>{if(t.cat!=='su'||t.id==='combo-tkk')return;try{const r=await fetch(new URL(t.id+'/version.json',base),{cache:'no-store'});if(!r.ok)return;const v=await r.json();if(v.version)t.version=String(v.version);if(v.file){const u=new URL(t.id+'/'+v.file,base).href;const h=await fetch(u,{method:'HEAD',cache:'no-store'}).catch(()=>null);if(h&&h.ok)t.dl=u}if(v.notes)t.extra=t.extra||('Mới: '+v.notes)}catch(e){}}));render()}
+
 render();
 // Kết nối kho dữ liệu (chỉ có khi web chạy trên Claude)
-(async()=>{if(!window.claude||!claude.use){document.querySelectorAll('a[href="#quan-tri"]').forEach(a=>a.hidden=true);loadSheet();return noAdmin()}
+(async()=>{if(!window.claude||!claude.use){document.querySelectorAll('a[href="#quan-tri"]').forEach(a=>a.hidden=true);loadSheet().then(loadUpdates);return noAdmin()}
  db=await claude.use('db');if(!db)return noAdmin();
  const t=setTimeout(()=>{},10000);
  db.collection('tools').onSnapshot(snap=>{clearTimeout(t);if(snap.empty&&snap.metadata.fromCache)return;const list=snap.docs.map(d=>({...d.data(),id:d.id}));tools=list.length?list:DEFAULTS.slice();render()},()=>{});
