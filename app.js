@@ -4,7 +4,7 @@ const ZALO='https://zalo.me/0972432199';
 const SHEET_CSV='';
 // Danh sách mặc định: dùng khi web chạy ở nơi không có kho dữ liệu (VD: hosting riêng), hoặc khi kho đang trống.
 const DEFAULTS=[
- {id:'tkk-export-pro',name:'TKK Export Pro',cat:'su',sub:'Xuất Layout, CAD, PDF',version:'2.5',req:'SketchUp 2021+',icon:'img/tkk-export-pro.svg',y:200000,l:390000,badge:'Đề xuất',order:10,desc:'Tự động nhận model, tạo bản vẽ, xuất file và kê vật liệu sang Layout. Quy trình SketchUp → AutoCAD → Layout → PDF chỉ với 1 click.'},
+ {id:'tkk-export-pro',name:'TKK Export Pro',cat:'su',sub:'Xuất Layout, CAD, PDF',version:'6.5',req:'SketchUp 2021+',icon:'img/tkk-export-pro.svg',y:200000,l:390000,badge:'Đề xuất',order:10,desc:'Tự động nhận model, tạo bản vẽ, xuất file và kê vật liệu sang Layout. Quy trình SketchUp → AutoCAD → Layout → PDF chỉ với 1 click.'},
  {id:'tkk-export-1click',name:'TKK Export 1CLICK',cat:'su',sub:'Xuất file chỉ với một cú nhấp',version:'1.0',req:'SketchUp 2021+',icon:'img/tkk-export-1click.svg',y:150000,l:290000,order:20,desc:''},
  {id:'tkk-lego',name:'TKK Lego',cat:'su',sub:'Công cụ Lego cho SketchUp',version:'1.0',req:'SketchUp 2021+',icon:'img/tkk-lego.svg',y:100000,l:150000,order:30,desc:''},
  {id:'combo-tkk',name:'Combo TKK',cat:'su',sub:'Export 1CLICK + Export Pro + Lego',version:'',req:'SketchUp 2021+',icon:'img/tkk-center.svg',y:300000,l:650000,badge:'Tiết kiệm nhất',extra:'Tặng thêm 1 máy bản Pro',order:40,desc:'Trọn bộ 3 tool trả phí, kèm 1 máy dùng bản Export Pro miễn phí.'},
@@ -159,7 +159,7 @@ async function loadSheet(){if(!SHEET_CSV)return;try{const res=await fetch(SHEET_
  if(list.length){tools=list;render()}}catch(e){}}
 
 // Đọc thư mục update/<id>/version.json (file tải cố định cho tool tự cập nhật)
-async function loadUpdates(){const base=new URL('update/',location.href);await Promise.all(tools.map(async t=>{if(t.cat!=='su'||t.id==='combo-tkk')return;try{const r=await fetch(new URL(t.id+'/version.json',base),{cache:'no-store'});if(!r.ok)return;const v=await r.json();if(v.version)t.version=String(v.version);const fu=v.download_url||v.file;if(fu){const u=new URL(String(fu).split('/').pop(),new URL(t.id+'/',base)).href;const h=await fetch(u,{method:'HEAD',cache:'no-store'}).catch(()=>null);if(h&&h.ok)t.dl=u}const cl=v.changelog||v.notes;if(cl)t.extra=t.extra||('Mới: '+cl)}catch(e){}}));render()}
+async function loadUpdates(){const base=new URL('update/',location.href);await Promise.all(tools.map(async t=>{if(t.cat!=='su'||t.id==='combo-tkk')return;try{const r=await fetch(new URL(t.id+'/version.json',base),{cache:'no-store'});if(!r.ok)return;const v=await r.json();if(v.version)t.version=String(v.version);const fu=v.download_url||v.file;if(fu){const u=/^https?:\/\//i.test(fu)&&new URL(fu).host===location.host?fu:new URL(String(fu).split('/').pop(),new URL(t.id+'/',base)).href;const h=await fetch(u,{method:'HEAD',cache:'no-store'}).catch(()=>null);if(h&&h.ok)t.dl=u}const cl=String(v.changelog||v.notes||'').split('\n')[0].replace(/^\d+\.\s*/,'');if(cl)t.extra=t.extra||('Mới: '+(cl.length>70?cl.slice(0,68)+'…':cl))}catch(e){}}));render()}
 
 render();
 // Kết nối kho dữ liệu (chỉ có khi web chạy trên Claude)

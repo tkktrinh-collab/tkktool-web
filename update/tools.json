@@ -3,8 +3,8 @@
     "id": "tkk-center",
     "name": "TKK Center",
     "version": "2.3",
-    "version_url": "https://tkktool.vn/update/tkk-center/version.json",
-    "download_url": "https://tkktool.vn/update/tkk-center/tkk_center.rbz"
+    "version_url": "https://tkktool.vn/update/versiontkkcenter.txt",
+    "download_url": "https://tkktool.vn/update/tkk_center.rbz"
   },
   {
     "id": "tkk-dim",
@@ -23,9 +23,9 @@
   {
     "id": "tkk-export-pro",
     "name": "TKK Export Pro",
-    "version": "2.5",
-    "version_url": "https://tkktool.vn/update/tkk-export-pro/version.json",
-    "download_url": "https://tkktool.vn/update/tkk-export-pro/tkk_export_pro.rbz"
+    "version": "6.5",
+    "version_url": "https://tkktool.vn/update/versionexportpro.txt",
+    "download_url": "https://tkktool.vn/update/tkk_export_proV6.5.rbz"
   },
   {
     "id": "tkk-lego",

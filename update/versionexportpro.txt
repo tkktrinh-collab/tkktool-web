@@ -1,0 +1,5 @@
+{
+  "version": "6.5",
+  "changelog": "1. Dim mặt đứng, mặt bên theo kiểu bản vẽ kỹ thuật: chỉ đo mép nhìn thấy, thẳng hàng thẳng cột, bớt Dim thừa và trùng\n2. Đưa Dim ra ngoài tấm gỗ, dễ đọc trên vân gỗ và màu đậm; chữ Dim Tahoma đậm nét\n3. Đổi lưới tự chọn Scene hợp hình dáng từng ô, tự chia ô, tỉ lệ và dàn trang\n4. AUTO bố trí theo hình chiếu: mặt đứng, mặt bên, mặt bằng gióng thẳng nhau; mặt cắt cùng tỉ lệ\n5. Xuất nhanh PDF là nút chính, dùng lại ảnh nét đã chụp nên xuất nhanh hơn hẳn; xuất LayOut/AutoCAD nằm ở Xuất Full\n6. Trích chi tiết phóng to và ghi chú chỉ dẫn ngay trên hình\n7. Chèn ảnh vào ô view, trang bìa; dán ảnh Ctrl+V; chỉnh tỉ lệ zoom ảnh bìa\n8. Tự lưu thay đổi; bảng bên trái chia 2 tab Layout và Khung tên\n9. Tên View màu đen, đặt giữa khung; khung tên hiện logo\n10. Nhận biết vật liệu rác/nghi ngờ, sửa được tên vật liệu trên bảng\n11. Sửa lỗi Layout trắng, Scene đã xoá, mất nút Export và giảm nguy cơ sập SketchUp 2025",
+  "download_url": "https://tkktool.vn/update/tkk_export_proV6.5.rbz"
+}
