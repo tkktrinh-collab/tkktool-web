@@ -32,6 +32,16 @@ h1{margin:0;font-size:32px;line-height:1.2}h1 small{font-size:15px;color:var(--g
 .f{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
 .f i{font-style:normal;font-size:28px;font-weight:800;color:var(--gold)}
 .f h3{margin:4px 0 6px;font-size:17px}.f p{margin:0;color:var(--mut);font-size:15px}
+.paybox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 36px}
+.paybox h2{margin:0 0 4px;font-size:22px}.pmut{color:var(--mut);margin:0 0 14px}
+.pform{display:flex;flex-wrap:wrap;gap:10px}.pform input,.pform select{flex:1 1 220px;min-height:46px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:#24262a;color:var(--ink);font:inherit}
+.pform button{border:0;cursor:pointer;font:inherit;font-weight:700}
+.perr{color:#ff7b7b;margin:10px 0 0}
+.pgrid{display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin-top:18px}
+.pqr{background:#fff;border-radius:12px;padding:8px;width:240px;max-width:100%}.pqr svg{display:block;width:100%;height:auto}
+.ptb{border-collapse:collapse;flex:1 1 260px;font-size:15px}.ptb td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}.ptb td:first-child{color:var(--mut);white-space:nowrap}
+.pamt{color:var(--gold)}.pcp{display:inline-block;margin-left:6px;padding:1px 8px;border:1px solid var(--line);border-radius:6px;font-size:12px;cursor:pointer;color:var(--mut)}
+.pnote{color:var(--mut);font-size:15px;margin:14px 0 10px}
 footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--mut);font-size:14px}
 @media(max-width:600px){.hero{flex-direction:column;align-items:flex-start}.hero img{width:84px;height:84px}h1{font-size:26px}}
 </style>
@@ -50,7 +60,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--mut);fon
 <div class="btns">
 <a class="btn dl" id="dl" href="https://tkktool.vn/update/tkk_export_proV6.5.rbz">⬇ Tải TKK Export Pro</a>
 <a class="btn buy" href="https://tkktool.vn/update/tkk_center.rbz">⬇ Tải TKK Center</a>
-<a class="btn buy" href="https://zalo.me/0972432199">Mua KEY qua Zalo 0972 432 199</a>
+<a class="btn buy" href="#mua">Mua KEY (QR chuyển khoản)</a>
 </div>
 <div class="vid"><iframe src="https://www.youtube.com/embed/Gb2uJjD67k0" title="TKK Export Pro" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 <p class="tag">TÙY BIẾN CỰC NHANH VÀ TỰ ĐỘNG GẦN NHƯ HOÀN TOÀN. GIAO DIỆN GIẢ LẬP LAYOUT TRÊN NỀN SKETCHUP SIÊU DỄ SỬ DỤNG, AI CŨNG CÓ THỂ LÀM ĐƯỢC KHÔNG CẦN BIẾT CHUYÊN MÔN. ĐẶC BIỆT LÀ ĐỘC QUYỀN XUẤT AUTOCAD GIỮ NGUYÊN HÌNH DẠNG TRÊN SKETCHUP.</p>
@@ -62,8 +72,10 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--mut);fon
 <div class="f"><i>05</i><h3>Trích chi tiết (Detail), thêm ảnh</h3><p>Xử lý nhiều Group/Component trong một lượt và giữ nguyên vị trí ban đầu, đảm bảo không gian phòng không thay đổi.</p></div>
 <div class="f"><i>06</i><h3>Xuất AutoCAD, LayOut và PDF</h3><p>Tạo file LayOut chỉnh sửa được cùng PDF, liên kết với nguồn SketchUp. Độc quyền xuất AutoCAD giữ đúng hình dạng Preview trên SketchUp.</p></div>
 </section>
+<section id="mua" class="paybox" data-name="TKK Export Pro" data-prefix="EXP" data-y="200000" data-l="390000"></section>
 </main>
 <footer><div class="w">Công ty cổ phần kiến trúc nội thất TKK · Zalo/Hotline 0972 432 199 · <a href="../">tkktool.vn</a></div></footer>
+<script src="../qrcode.js"></script><script src="../pay.js"></script>
 <script>
 // Luôn hiện phiên bản và link tải mới nhất theo file cập nhật
 fetch('../update/versionexportpro.txt',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{if(!v)return;if(v.version){document.getElementById('ver').textContent='v'+v.version;document.getElementById('ver2').textContent=v.version}if(/^https:\/\/tkktool\.vn\//.test(v.download_url||''))document.getElementById('dl').href=v.download_url}).catch(()=>{});
