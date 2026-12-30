@@ -1,9 +1,5 @@
 {
-  "id": "tkk-tools",
-  "name": "TKK Tools",
   "version": "1.0",
-  "file": "TKK_TOOLS.rbz",
-  "notes": "",
-  "date": "2026-12-30",
-  "min_sketchup": "2021"
+  "changelog": "",
+  "download_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-tools/tkk_tools.rbz"
 }

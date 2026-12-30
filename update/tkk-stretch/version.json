@@ -1,9 +1,5 @@
 {
-  "id": "tkk-stretch",
-  "name": "TKK Stretch",
   "version": "1.0",
-  "file": "TKK_STRETCH.rbz",
-  "notes": "",
-  "date": "2026-12-30",
-  "min_sketchup": "2021"
+  "changelog": "",
+  "download_url": "https://tkktrinh-collab.github.io/tkktool-web/update/tkk-stretch/tkk_stretch.rbz"
 }

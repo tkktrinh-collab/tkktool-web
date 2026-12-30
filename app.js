@@ -8,6 +8,7 @@ const DEFAULTS=[
  {id:'tkk-export-1click',name:'TKK Export 1CLICK',cat:'su',sub:'Xuất file chỉ với một cú nhấp',version:'1.0',req:'SketchUp 2021+',icon:'img/tkk-export-1click.svg',y:150000,l:290000,order:20,desc:''},
  {id:'tkk-lego',name:'TKK Lego',cat:'su',sub:'Công cụ Lego cho SketchUp',version:'1.0',req:'SketchUp 2021+',icon:'img/tkk-lego.svg',y:100000,l:150000,order:30,desc:''},
  {id:'combo-tkk',name:'Combo TKK',cat:'su',sub:'Export 1CLICK + Export Pro + Lego',version:'',req:'SketchUp 2021+',icon:'img/tkk-center.svg',y:300000,l:650000,badge:'Tiết kiệm nhất',extra:'Tặng thêm 1 máy bản Pro',order:40,desc:'Trọn bộ 3 tool trả phí, kèm 1 máy dùng bản Export Pro miễn phí.'},
+ {id:'tkk-center',name:'TKK Center',cat:'su',sub:'Kích hoạt bản quyền & cập nhật tool TKK',version:'2.3',req:'SketchUp 2021+',icon:'img/tkk-center.svg',y:0,l:0,badge:'Cần có',order:35,desc:'Kích hoạt bản quyền, dùng thử, bật/tắt icon, phím tắt và tự cập nhật tất cả tool TKK. Cài TKK Center trước khi dùng các tool khác.'},
  {id:'tkk-dim',name:'TKK Dim',cat:'su',sub:'Ghi kích thước nhanh',version:'1.0',req:'SketchUp 2021+',icon:'img/tkk-dim.svg',badge:'Mới',order:50,desc:''},
  {id:'tkk-stretch',name:'TKK Stretch',cat:'su',sub:'Kéo giãn đối tượng theo một phía',version:'1.0',req:'SketchUp 2021+',icon:'img/tkk-stretch.svg',badge:'Mới',order:60,desc:''},
  {id:'tkk-solid-cut',name:'TKK Solid Cut',cat:'su',sub:'Cắt khối solid nhanh',version:'1.0',req:'SketchUp 2021+',icon:'img/tkk-solid-cut.svg',order:70,desc:''},
@@ -158,7 +159,7 @@ async function loadSheet(){if(!SHEET_CSV)return;try{const res=await fetch(SHEET_
  if(list.length){tools=list;render()}}catch(e){}}
 
 // Đọc thư mục update/<id>/version.json (file tải cố định cho tool tự cập nhật)
-async function loadUpdates(){const base=new URL('update/',location.href);await Promise.all(tools.map(async t=>{if(t.cat!=='su'||t.id==='combo-tkk')return;try{const r=await fetch(new URL(t.id+'/version.json',base),{cache:'no-store'});if(!r.ok)return;const v=await r.json();if(v.version)t.version=String(v.version);if(v.file){const u=new URL(t.id+'/'+v.file,base).href;const h=await fetch(u,{method:'HEAD',cache:'no-store'}).catch(()=>null);if(h&&h.ok)t.dl=u}if(v.notes)t.extra=t.extra||('Mới: '+v.notes)}catch(e){}}));render()}
+async function loadUpdates(){const base=new URL('update/',location.href);await Promise.all(tools.map(async t=>{if(t.cat!=='su'||t.id==='combo-tkk')return;try{const r=await fetch(new URL(t.id+'/version.json',base),{cache:'no-store'});if(!r.ok)return;const v=await r.json();if(v.version)t.version=String(v.version);const fu=v.download_url||v.file;if(fu){const u=new URL(String(fu).split('/').pop(),new URL(t.id+'/',base)).href;const h=await fetch(u,{method:'HEAD',cache:'no-store'}).catch(()=>null);if(h&&h.ok)t.dl=u}const cl=v.changelog||v.notes;if(cl)t.extra=t.extra||('Mới: '+cl)}catch(e){}}));render()}
 
 render();
 // Kết nối kho dữ liệu (chỉ có khi web chạy trên Claude)
