@@ -99,6 +99,22 @@
   "images": []
  },
  {
+  "id": "tkk-stair",
+  "name": "TKK Stair",
+  "cat": "su",
+  "sub": "Dựng cầu thang, lan can, tay vịn",
+  "version": "1.5",
+  "req": "SketchUp 2021+ · TKK Center 2.1+",
+  "icon": "img/tkk-stair.svg",
+  "y": 0,
+  "l": 0,
+  "contact": true,
+  "badge": "Sắp có",
+  "order": 42,
+  "desc": "Dựng cầu thang từ mặt bằng, tự nhận bậc 3D, lắp trụ theo tiết diện tay vịn ở đầu thang, cuối thang và chỗ ngắt tường, lắp lan can và tay vịn. Trụ thang có sẵn hoặc lấy từ SKP.",
+  "version_file": ""
+ },
+ {
   "id": "tkk-dc-suite",
   "name": "TKK DC Suite",
   "cat": "su",
