@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TKK Thống Kê Gỗ – Thống kê tấm gỗ và cạnh dán vát | TKKTool.vn</title>
+<meta name="description" content="Quét chọn cánh, tủ hoặc cả cụm tủ, tool lập bảng tên tấm, vật liệu, dày, dài, rộng cùng chiều dài cạnh vát và cạnh thẳng. Bấm vào tên tấm để nhảy tới đúng tấm trong model, kiểm tra và sửa rồi cập nhật lại bảng. Bảng xuất ra file CSV mở được bằng Excel.">
+<link rel="icon" href="../img/tkk-center.svg">
+<link rel="stylesheet" href="../admin/tool-page.css">
+</head>
+<body>
+<header><div class="w"><a href="../"><img src="../img/tkk-center.svg" alt=""></a><b>TKK<span>Tool</span>.vn</b><nav><a href="../">← Tất cả tool</a></nav></div></header>
+<main class="w">
+<section class="hero"><img src="../img/tkk-thong-ke-go.svg" alt="TKK Thống Kê Gỗ"><div><h1>TKK Thống Kê Gỗ <small id="ver">v1.1.1</small></h1><p class="lead">Quét chọn cánh, tủ hoặc cả cụm tủ, tool lập bảng tên tấm, vật liệu, dày, dài, rộng cùng chiều dài cạnh vát và cạnh thẳng. Bấm vào tên tấm để nhảy tới đúng tấm trong model, kiểm tra và sửa rồi cập nhật lại bảng. Bảng xuất ra file CSV mở được bằng Excel.</p></div></section>
+<div class="meta"><span>Phiên bản: <b id="ver2">1.1.1</b></span><span>Yêu cầu: <b>SketchUp 2021+</b> và <b>TKK Center</b></span><span><b>Miễn phí</b></span></div>
+<div class="btns"><a class="btn dl" id="dl" href="https://tkktool.vn/update/tkk_thong_ke_goV1.1.1.rbz">⬇ Tải TKK Thống Kê Gỗ</a><a class="btn buy" href="https://tkktool.vn/update/tkk_center.rbz">⬇ Tải TKK Center</a></div>
+<p class="tag">Quét một lần, có ngay bảng thống kê tấm gỗ</p>
+<section class="feat">
+<div class="f"><i>01</i><h3>Đọc tấm trong cụm tủ</h3><p>Tự đi vào các group lồng nhau để lấy từng tấm, bỏ qua tấm đang ẩn.</p></div>
+<div class="f"><i>02</i><h3>Nhảy tới tấm</h3><p>Bấm tên tấm trong bảng, SketchUp chọn và đưa góc nhìn tới đúng tấm đó.</p></div>
+<div class="f"><i>03</i><h3>Chọn cạnh dán vát</h3><p>Bấm trực tiếp vào cạnh để thêm hoặc bỏ dán vát, chiều dài tự tính lại. Nhận nẹp ABF đặt tên VAT.</p></div>
+<div class="f"><i>04</i><h3>Sắp xếp và xuất file</h3><p>Bấm tiêu đề cột để sắp xếp, xuất file CSV theo đúng thứ tự đang xem.</p></div>
+</section>
+
+<section class="paybox"><h2>Miễn phí</h2><p class="pnote">Tải về và cài đặt. Cần có <b>TKK Center</b> để bật/tắt và tự cập nhật.</p></section>
+</main>
+<footer><div class="w">Công ty cổ phần kiến trúc nội thất TKK · Zalo/Hotline 0972 432 199 · <a href="../">tkktool.vn</a></div></footer>
+<script>
+fetch("../update/versiontkkthongkego.txt",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(v){if(!v)return;var a=document.getElementById("ver"),b=document.getElementById("ver2"),d=document.getElementById("dl");if(v.version){if(a)a.textContent="v"+v.version;if(b)b.textContent=v.version}if(d&&/^https:\/\/tkktool\.vn\//.test(v.download_url||""))d.href=v.download_url}).catch(function(){});
+</script>
+</body>
+</html>

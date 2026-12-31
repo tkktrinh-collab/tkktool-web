@@ -1,0 +1,5 @@
+{
+  "version": "1.1.1",
+  "changelog": "1. Bản đầu tiên trên tkktool.vn.\n2. Quản lý biểu tượng và cập nhật bản mới qua TKK Center.",
+  "download_url": "https://tkktool.vn/update/tkk_thong_ke_goV1.1.1.rbz"
+}

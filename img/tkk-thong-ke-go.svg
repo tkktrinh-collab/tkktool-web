@@ -1,9 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512">
-<defs><linearGradient id="bgtkk-thong-ke-go" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d56c9"/><stop offset="1" stop-color="#0f1f5c"/></linearGradient>
-<linearGradient id="hltkk-thong-ke-go" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
-<rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bgtkk-thong-ke-go)"/>
-<rect x="16" y="16" width="480" height="240" rx="112" fill="url(#hltkk-thong-ke-go)"/>
-<rect x="17.5" y="17.5" width="477" height="477" rx="110.5" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="3"/>
-<rect x="96" y="96" width="320" height="320" rx="64" fill="#fff"/>
-<image x="116" y="116" width="280" height="280" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPgogIDxwYXRoIGQ9Ik00IDNoMjR2MjZINHoiIHN0cm9rZT0iIzBCMkE1QyIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8cGF0aCBkPSJNOSAxMGgyTTkgMTZoMk05IDIyaDJNMTUgMTBoN00xNSAxNmg3TTE1IDIyaDciIHN0cm9rZT0iIzBCMkE1QyIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8cGF0aCBkPSJNMjggM3YyNiIgc3Ryb2tlPSIjRDcxOTIwIiBzdHJva2Utd2lkdGg9IjQiLz4KPC9zdmc+Cg==" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPgogIDxwYXRoIGQ9Ik00IDNoMjR2MjZINHoiIHN0cm9rZT0iIzBCMkE1QyIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8cGF0aCBkPSJNOSAxMGgyTTkgMTZoMk05IDIyaDJNMTUgMTBoN00xNSAxNmg3TTE1IDIyaDciIHN0cm9rZT0iIzBCMkE1QyIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8cGF0aCBkPSJNMjggM3YyNiIgc3Ryb2tlPSIjRDcxOTIwIiBzdHJva2Utd2lkdGg9IjQiLz4KPC9zdmc+Cg=="/>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M4 3h24v26H4z" stroke="#0B2A5C" stroke-width="2.4"/>
+  <path d="M9 10h2M9 16h2M9 22h2M15 10h7M15 16h7M15 22h7" stroke="#0B2A5C" stroke-width="2.4"/>
+  <path d="M28 3v26" stroke="#D71920" stroke-width="4"/>
 </svg>
