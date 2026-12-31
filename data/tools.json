@@ -179,11 +179,19 @@
   "name": "TKK Reset",
   "cat": "su",
   "sub": "Đưa đối tượng về trạng thái ban đầu",
-  "version": "1.0",
+  "version": "4.1",
   "req": "SketchUp 2021+",
   "icon": "img/tkk-reset.svg",
   "order": 90,
-  "desc": ""
+  "desc": "TKK Reset giúp sửa nhanh các tấm ván (Group/Component) bị lỗi hình trong SketchUp. Tool nắn lại hệ trục, dựng lại tấm ván phẳng và đều độ dày, làm mượt đường cong. Ngoài ra còn đưa khối về hình hộp, xóa vật liệu và khôi phục viền khối, tất cả trong một bảng.",
+  "y": 0,
+  "l": 0,
+  "badge": "",
+  "video": "",
+  "page": "tkk-reset/",
+  "dl": "https://tkktool.vn/update/tkk_resetV4.1.rbz",
+  "version_file": "versiontkkreset.txt",
+  "images": []
  },
  {
   "id": "tkk-tools",

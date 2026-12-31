@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
-  "changelog": "",
-  "download_url": "https://tkktool.vn/update/tkk-reset/tkk_reset.rbz"
+  "version": "4.1",
+  "changelog": "1. Thêm chế độ Khôi phục viền khối: làm mượt cạnh trên mặt cong và làm nét lại viền, có 6 mức để chọn.\n2. Về khối hộp (Box): chọn được Kích thước phủ bì hoặc Độ dày yêu cầu.\n3. Chỉ xóa vật liệu: xóa được cả các khối con lồng bên trong, không làm thay đổi trục và không ảnh hưởng bản sao ngoài vùng chọn.\n4. Bỏ qua khối đang khóa và báo cho bạn biết; nếu gặp lỗi thì tự hoàn tác.",
+  "download_url": "https://tkktool.vn/update/tkk_resetV4.1.rbz"
 }

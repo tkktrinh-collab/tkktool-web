@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TKK Reset – Đưa đối tượng về trạng thái ban đầu | TKKTool.vn</title>
+<meta name="description" content="TKK Reset giúp sửa nhanh các tấm ván (Group/Component) bị lỗi hình trong SketchUp. Tool nắn lại hệ trục, dựng lại tấm ván phẳng và đều độ dày, làm mượt đường cong. Ngoài ra còn đưa khối về hình hộp, xóa vật liệu và khôi phục viền khối, tất cả trong một bảng.">
+<link rel="icon" href="../img/tkk-center.svg">
+<link rel="stylesheet" href="../admin/tool-page.css">
+</head>
+<body>
+<header><div class="w"><a href="../"><img src="../img/tkk-center.svg" alt=""></a><b>TKK<span>Tool</span>.vn</b><nav><a href="../">← Tất cả tool</a></nav></div></header>
+<main class="w">
+<section class="hero"><img src="../img/tkk-reset.svg" alt="TKK Reset"><div><h1>TKK Reset <small id="ver">v4.1</small></h1><p class="lead">TKK Reset giúp sửa nhanh các tấm ván (Group/Component) bị lỗi hình trong SketchUp. Tool nắn lại hệ trục, dựng lại tấm ván phẳng và đều độ dày, làm mượt đường cong. Ngoài ra còn đưa khối về hình hộp, xóa vật liệu và khôi phục viền khối, tất cả trong một bảng.</p></div></section>
+<div class="meta"><span>Phiên bản: <b id="ver2">4.1</b></span><span>Yêu cầu: <b>SketchUp 2021+</b> và <b>TKK Center</b></span><span><b>Miễn phí</b></span></div>
+<div class="btns"><a class="btn dl" id="dl" href="https://tkktool.vn/update/tkk_resetV4.1.rbz">⬇ Tải TKK Reset</a><a class="btn buy" href="https://tkktool.vn/update/tkk_center.rbz">⬇ Tải TKK Center</a></div>
+<section class="feat">
+<div class="f"><i>01</i><h3>Giữ hình dạng, làm mượt đường cong</h3><p>Dựng lại tấm ván theo đường bao gốc, giữ nguyên hoặc làm mượt tự động, hoặc tự chọn số vòng lặp.</p></div>
+<div class="f"><i>02</i><h3>Về khối hộp (Box)</h3><p>Dựng lại khối theo kích thước phủ bì hoặc theo độ dày bạn nhập.</p></div>
+<div class="f"><i>03</i><h3>Khôi phục viền khối</h3><p>Làm mượt cạnh thừa trên mặt cong và làm nét lại viền khối, có 6 mức để chọn.</p></div>
+<div class="f"><i>04</i><h3>Chỉ xóa vật liệu</h3><p>Xóa vật liệu của khối đã chọn và các khối con bên trong, giữ nguyên trục.</p></div>
+</section>
+
+<section class="paybox"><h2>Miễn phí</h2><p class="pnote">Tải về và cài đặt. Cần có <b>TKK Center</b> để bật/tắt và tự cập nhật.</p></section>
+</main>
+<footer><div class="w">Công ty cổ phần kiến trúc nội thất TKK · Zalo/Hotline 0972 432 199 · <a href="../">tkktool.vn</a></div></footer>
+<script>
+fetch("../update/versiontkkreset.txt",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(v){if(!v)return;var a=document.getElementById("ver"),b=document.getElementById("ver2"),d=document.getElementById("dl");if(v.version){if(a)a.textContent="v"+v.version;if(b)b.textContent=v.version}if(d&&/^https:\/\/tkktool\.vn\//.test(v.download_url||""))d.href=v.download_url}).catch(function(){});
+</script>
+</body>
+</html>
