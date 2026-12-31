@@ -142,12 +142,15 @@
   function utf8b64(str) { return b64(new TextEncoder().encode(str)); }
   function ext(n) { return low(n.split('.').pop()); }
 
-  function plan(p, list) {
+  function plan(p, list, oldDl) {
     var t = p.tool, files = [], old = list.filter(function (x) { return x.id === t.id; })[0];
     var icon = old && old.icon ? old.icon : 'img/tkk-center.svg';
     if (p.icon) { icon = 'img/' + t.id + '.' + ext(p.icon.name); files.push({ path: icon, bytes: p.icon.bytes }); }
     var imgs = p.images.map(function (im, i) { var path = t.id + '/anh-' + (i + 1) + '.' + ext(im.name); files.push({ path: path, bytes: im.bytes }); return 'anh-' + (i + 1) + '.' + ext(im.name); });
-    var dl = old && old.dl ? old.dl : '';
+    // Zip không có ảnh thì giữ ảnh đã đăng lần trước
+    if (!imgs.length && old && Array.isArray(old.images)) imgs = old.images.slice();
+    // Zip không có .rbz thì giữ link tải cũ (từ danh sách, hoặc từ file version.json đã đăng)
+    var dl = (old && old.dl) || oldDl || '';
     if (p.rbz) {
       dl = SITE + '/update/' + p.rbz.name;
       files.push({ path: 'update/' + p.rbz.name, bytes: p.rbz.bytes });
@@ -157,13 +160,14 @@
     } else if (t.version_file) {
       dl = dl || '';
     }
-    var entry = {
+    var entry = Object.assign({}, old || {}, {
       id: t.id, name: t.name, cat: t.category, sub: t.sub || '', version: t.version || (old && old.version) || '',
       req: t.req || 'SketchUp 2021+', icon: icon, y: t.price_year, l: t.price_life, badge: t.badge || '',
       order: +t.order || (old && old.order) || (list.length + 1) * 10, desc: t.desc || '',
-      video: t.video || '', page: t.id + '/', dl: dl, version_file: t.version_file || ''
-    };
+      video: t.video || '', page: t.id + '/', dl: dl, version_file: t.version_file || (old && old.version_file) || '', images: imgs
+    });
     if (t.extra) entry.extra = t.extra;
+    if (p.rbz) entry.version = t.version;
     var next = list.filter(function (x) { return x.id !== t.id; });
     next.push(entry); next.sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
     files.push({ path: 'data/tools.json', text: JSON.stringify(next, null, 1) + '\n' });
@@ -177,8 +181,10 @@
 
   function show(p) {
     var t = p.tool;
-    return loadList().then(function (list) {
-      var pl = plan(p, list);
+    return Promise.all([loadList(), fetch('../update/' + t.id + '/version.json?_=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })]).then(function (rs) {
+      var list = rs[0], oldDl = /^https:\/\/tkktool\.vn\//.test(rs[1].download_url || '') ? rs[1].download_url : '';
+      p.oldDl = oldDl;
+      var pl = plan(p, list, oldDl);
       $('prev').hidden = false;
       $('pvTitle').textContent = (pl.isNew ? 'Bài MỚI: ' : 'Sửa bài: ') + t.name + (t.version ? ' v' + t.version : '');
       $('pvList').innerHTML = pl.files.map(function (f) { return '<li><code>' + esc(f.path) + '</code></li>'; }).join('');
@@ -225,7 +231,7 @@
         return JSON.parse(decodeURIComponent(escape(atob(f.content.replace(/\n/g, '')))));
       }).catch(function () { return []; });
     }).then(function (list) {
-      pl = plan(pkg, list);
+      pl = plan(pkg, list, pkg.oldDl);
       return Promise.all(pl.files.map(function (f) {
         return gh('/git/blobs', { method: 'POST', body: f.bytes ? { content: b64(f.bytes), encoding: 'base64' } : { content: utf8b64(f.text), encoding: 'base64' } })
           .then(function (b) { return { path: f.path, mode: '100644', type: 'blob', sha: b.sha }; });
