@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
-  "changelog": "",
-  "download_url": "https://tkktool.vn/update/tkk-stretch/tkk_stretch.rbz"
+  "version": "2.6.6",
+  "changelog": "1. Quét vùng chạy nhanh hơn trên model lớn\n2. Phụ kiện nhỏ không còn bị cắt đôi khi kéo\n3. Sửa một số lỗi khiến thao tác kéo bị từ chối\n4. Không còn chặn thao tác khi co quá hoặc cắt qua chi tiết (bấm Ctrl+Z nếu hình chưa đúng)",
+  "download_url": "https://tkktool.vn/update/tkk_stretchV2.6.6.rbz"
 }

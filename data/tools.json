@@ -95,12 +95,19 @@
   "name": "TKK Stretch",
   "cat": "su",
   "sub": "Kéo giãn đối tượng theo một phía",
-  "version": "1.0",
+  "version": "2.6.6",
   "req": "SketchUp 2021+",
   "icon": "img/tkk-stretch.svg",
   "badge": "Mới",
   "order": 60,
-  "desc": ""
+  "desc": "",
+  "y": 0,
+  "l": 0,
+  "video": "",
+  "page": "tkk-stretch/",
+  "dl": "https://tkktool.vn/update/tkk_stretchV2.6.6.rbz",
+  "version_file": "versiontkkstretch.txt",
+  "images": []
  },
  {
   "id": "tkk-solid-cut",
