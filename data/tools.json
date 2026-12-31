@@ -6,14 +6,17 @@
   "page": "tkk-export-pro/",
   "cat": "su",
   "sub": "Xuất Layout, CAD, PDF",
-  "version": "6.5",
+  "version": "6.6",
   "req": "SketchUp 2021+",
   "icon": "img/tkk-export-pro.svg",
   "y": 200000,
   "l": 390000,
   "badge": "Đề xuất",
   "order": 10,
-  "desc": "Tự động nhận model, tạo bản vẽ, xuất file và kê vật liệu sang Layout. Quy trình SketchUp → AutoCAD → Layout → PDF chỉ với 1 click."
+  "desc": "Tự động nhận model, tạo bản vẽ, xuất file và kê vật liệu sang Layout. Quy trình SketchUp → AutoCAD → Layout → PDF chỉ với 1 click.",
+  "dl": "https://tkktool.vn/update/tkk_export_proV6.6.rbz",
+  "version_file": "versionexportpro.txt",
+  "images": []
  },
  {
   "id": "tkk-export-1click",
@@ -42,6 +45,20 @@
   "desc": ""
  },
  {
+  "id": "tkk-center",
+  "name": "TKK Center",
+  "cat": "su",
+  "sub": "Kích hoạt bản quyền & cập nhật tool TKK",
+  "version": "2.3",
+  "req": "SketchUp 2021+",
+  "icon": "img/tkk-center.svg",
+  "y": 0,
+  "l": 0,
+  "badge": "Cần có",
+  "order": 35,
+  "desc": "Kích hoạt bản quyền, dùng thử, bật/tắt icon, phím tắt và tự cập nhật tất cả tool TKK. Cài TKK Center trước khi dùng các tool khác."
+ },
+ {
   "id": "combo-tkk",
   "name": "Combo TKK",
   "cat": "su",
@@ -55,20 +72,6 @@
   "extra": "Tặng thêm 1 máy bản Pro",
   "order": 40,
   "desc": "Trọn bộ 3 tool trả phí, kèm 1 máy dùng bản Export Pro miễn phí."
- },
- {
-  "id": "tkk-center",
-  "name": "TKK Center",
-  "cat": "su",
-  "sub": "Kích hoạt bản quyền & cập nhật tool TKK",
-  "version": "2.3",
-  "req": "SketchUp 2021+",
-  "icon": "img/tkk-center.svg",
-  "y": 0,
-  "l": 0,
-  "badge": "Cần có",
-  "order": 35,
-  "desc": "Kích hoạt bản quyền, dùng thử, bật/tắt icon, phím tắt và tự cập nhật tất cả tool TKK. Cài TKK Center trước khi dùng các tool khác."
  },
  {
   "id": "tkk-dim",
