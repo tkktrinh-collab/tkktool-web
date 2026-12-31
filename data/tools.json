@@ -49,14 +49,19 @@
   "name": "TKK Center",
   "cat": "su",
   "sub": "Kích hoạt bản quyền & cập nhật tool TKK",
-  "version": "2.3",
+  "version": "2.4",
   "req": "SketchUp 2021+",
   "icon": "img/tkk-center.svg",
   "y": 0,
   "l": 0,
   "badge": "Cần có",
   "order": 35,
-  "desc": "Kích hoạt bản quyền, dùng thử, bật/tắt icon, phím tắt và tự cập nhật tất cả tool TKK. Cài TKK Center trước khi dùng các tool khác."
+  "desc": "Kích hoạt bản quyền, dùng thử, bật/tắt icon, phím tắt và tự cập nhật tất cả tool TKK. Cài TKK Center trước khi dùng các tool khác.",
+  "video": "",
+  "page": "tkk-center/",
+  "dl": "https://tkktool.vn/update/tkk_centerV2.4.rbz",
+  "version_file": "versiontkkcenter.txt",
+  "images": []
  },
  {
   "id": "combo-tkk",
