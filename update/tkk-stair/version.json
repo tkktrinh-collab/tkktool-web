@@ -1,0 +1,5 @@
+{
+  "version": "1.5",
+  "changelog": "Bản phát hành đầu tiên:\n1. Tạo mặt bằng cầu thang từ 8 mẫu, dựng thang 3D từ mặt bằng\n2. Tự nhận bậc của thang 3D có sẵn để lắp lan can, tay vịn và trụ\n3. Trụ theo tiết diện tay vịn ở đầu thang, cuối thang và chỗ ngắt tường\n4. Trụ có sẵn hoặc lấy từ file SKP\n5. Dò tường để chia đoạn lan can, tay vịn và tạo len cổ bậc",
+  "download_url": "https://tkktool.vn/update/tkk_stairV1.5.rbz"
+}

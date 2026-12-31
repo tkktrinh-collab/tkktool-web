@@ -111,7 +111,11 @@
   "badge": "Sắp có",
   "order": 42,
   "desc": "Dựng cầu thang từ mặt bằng, tự nhận bậc 3D, lắp trụ theo tiết diện tay vịn ở đầu thang, cuối thang và chỗ ngắt tường, lắp lan can và tay vịn. Trụ thang có sẵn hoặc lấy từ SKP.",
-  "version_file": ""
+  "version_file": "versiontkkcauthang.txt",
+  "video": "",
+  "page": "tkk-stair/",
+  "dl": "https://tkktool.vn/update/tkk_stairV1.5.rbz",
+  "images": []
  },
  {
   "id": "tkk-dc-suite",
