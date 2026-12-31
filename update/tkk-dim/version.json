@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
-  "changelog": "",
-  "download_url": "https://tkktool.vn/update/tkk-dim/tkk_dim.rbz"
+  "version": "1.4.4",
+  "changelog": "1. Dim đã tạo tự cập nhật ngay sau khi mở lại SketchUp\n2. Hiện lại dòng hướng dẫn trên màn hình của Dim Ray và Dim Continue\n3. Dim góc: click đặt Dim ngay không còn làm mất điểm đã chọn\n4. Gọn menu Extensions, mục Kiểm tra / cập nhật Dim nằm trong TKK Dim\n5. Chữ trong các hộp cài đặt ngắn gọn, không còn bị cắt\n6. Extension Manager hiện đúng số phiên bản",
+  "download_url": "https://tkktool.vn/update/tkk_dimV1.4.4.rbz"
 }

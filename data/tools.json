@@ -83,12 +83,19 @@
   "name": "TKK Dim",
   "cat": "su",
   "sub": "Ghi kích thước nhanh",
-  "version": "1.0",
+  "version": "1.4.4",
   "req": "SketchUp 2021+",
   "icon": "img/tkk-dim.svg",
   "badge": "Mới",
   "order": 50,
-  "desc": ""
+  "desc": "",
+  "y": 0,
+  "l": 0,
+  "video": "",
+  "page": "tkk-dim/",
+  "dl": "https://tkktool.vn/update/tkk_dimV1.4.4.rbz",
+  "version_file": "versiontkkdim.txt",
+  "images": []
  },
  {
   "id": "tkk-stretch",

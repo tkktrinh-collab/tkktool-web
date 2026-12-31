@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TKK Dim – Ghi kích thước nhanh | TKKTool.vn</title>
+<meta name="description" content="Ghi kích thước nhanh">
+<link rel="icon" href="../img/tkk-center.svg">
+<link rel="stylesheet" href="../admin/tool-page.css">
+</head>
+<body>
+<header><div class="w"><a href="../"><img src="../img/tkk-center.svg" alt=""></a><b>TKK<span>Tool</span>.vn</b><nav><a href="../">← Tất cả tool</a></nav></div></header>
+<main class="w">
+<section class="hero"><img src="../img/tkk-dim.svg" alt="TKK Dim"><div><h1>TKK Dim <small id="ver">v1.4.4</small></h1></div></section>
+<div class="meta"><span>Phiên bản: <b id="ver2">1.4.4</b></span><span>Yêu cầu: <b>SketchUp 2021+</b> và <b>TKK Center</b></span><span><b>Miễn phí</b></span></div>
+<div class="btns"><a class="btn dl" id="dl" href="https://tkktool.vn/update/tkk_dimV1.4.4.rbz">⬇ Tải TKK Dim</a><a class="btn buy" href="https://tkktool.vn/update/tkk_center.rbz">⬇ Tải TKK Center</a></div>
+
+<section class="paybox"><h2>Miễn phí</h2><p class="pnote">Tải về và cài đặt. Cần có <b>TKK Center</b> để bật/tắt và tự cập nhật.</p></section>
+</main>
+<footer><div class="w">Công ty cổ phần kiến trúc nội thất TKK · Zalo/Hotline 0972 432 199 · <a href="../">tkktool.vn</a></div></footer>
+<script>
+fetch("../update/versiontkkdim.txt",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(v){if(!v)return;var a=document.getElementById("ver"),b=document.getElementById("ver2"),d=document.getElementById("dl");if(v.version){if(a)a.textContent="v"+v.version;if(b)b.textContent=v.version}if(d&&/^https:\/\/tkktool\.vn\//.test(v.download_url||""))d.href=v.download_url}).catch(function(){});
+</script>
+</body>
+</html>
