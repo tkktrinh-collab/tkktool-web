@@ -32,10 +32,10 @@ const autoIcon=name=>{const w=String(name||'?').replace(/^TKK[\s_-]*/i,'').trim(
  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d56c9"/><stop offset="1" stop-color="#0f1f5c"/></linearGradient></defs><rect x="16" y="16" width="480" height="480" rx="112" fill="url(#g)"/><rect x="17.5" y="17.5" width="477" height="477" rx="110.5" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="3"/><text x="256" y="300" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="${t.length>1?190:240}" fill="#fff" text-anchor="middle">${esc(t)}</text><rect x="150" y="360" width="212" height="22" rx="11" fill="#ff3b44"/></svg>`;
  return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)};
 const iconOf=p=>okImg(p.icon)?p.icon:autoIcon(p.name);
-const paid=p=>(+p.y||0)>0||(+p.l||0)>0;
+const paid=p=>(+p.y||0)>0||(+p.l||0)>0||!!p.contact;
 const meta=p=>[p.req,p.version?'v'+p.version:''].filter(Boolean).join(' · ');
 const GROUP='https://zalo.me/g/qbtmom6sd7dgkqu5mfck';
-const priceLine=p=>paid(p)?[+p.y?`${k(p.y)}/năm`:'',+p.l?`${k(p.l)} vĩnh viễn`:''].filter(Boolean).join(' · '):'Miễn phí';
+const priceLine=p=>p.contact&&!+p.y&&!+p.l?'Giá: liên hệ Zalo':paid(p)?[+p.y?`${k(p.y)}/năm`:'',+p.l?`${k(p.l)} vĩnh viễn`:''].filter(Boolean).join(' · '):'Miễn phí';
 const card=p=>`<article class="card${paid(p)?'':' free'}" data-id="${esc(p.id)}"><div class="art det">${p.badge?`<span class="rib${p.badge==='Tiết kiệm nhất'||p.badge==='Hot'?' red':''}">${esc(p.badge)}</span>`:''}<img src="${esc(iconOf(p))}" alt=""></div><div class="info"><div class="nr"><h3 class="det">${esc(p.name)}</h3>${p.version?`<span class="vp">v${esc(p.version)}</span>`:''}</div><p class="d2">${esc(p.sub||p.desc||'')}</p><p class="pl">${esc(priceLine(p))}${p.extra?`<span class="ex">${esc(p.extra)}</span>`:''}</p></div><div class="b3">${okUrl(p.video)?`<a class="b" href="${esc(p.video)}">▶ Video</a>`:`<button type="button" class="b det">Chi tiết</button>`}<a class="b dlb" href="${okUrl(p.dl)?esc(p.dl):ZALO}">⬇ Tải xuống</a>${paid(p)?`<a class="b gb" href="${ZALO}">Mua</a>`:`<a class="b gb" href="${GROUP}">Giao lưu</a>`}</div></article>`;
 const row=p=>`<div class="fr2" data-id="${esc(p.id)}"><img class="det" src="${esc(iconOf(p))}" alt=""><div><div class="t"><b class="det">${esc(p.name)}</b>${p.version?`<small>${esc(p.version)}</small>`:''}${p.badge?`<span class="bd${p.badge==='Hot'?' red':''}">${esc(p.badge)}</span>`:''}</div>${p.sub?`<p>${esc(p.sub)}</p>`:''}</div><div class="r"><span>Miễn phí</span><a href="${okUrl(p.dl)?esc(p.dl):ZALO}">⬇ Tải</a></div></div>`;
 const visible=()=>tools.filter(p=>!p.hidden).sort((a,b)=>(a.order??999)-(b.order??999)||String(a.name).localeCompare(b.name));
@@ -51,7 +51,7 @@ function render(){
 }
 // Hộp chi tiết
 function openDetail(id){const p=tools.find(t=>t.id===id);if(!p)return;
- const rows=paid(p)?[['Máy đầu',p.y,p.l],['Máy thứ 2 (50%)',p.y/2,p.l/2],['Máy thứ 3 (40%)',p.y*.4,p.l*.4]]:[];
+ const rows=paid(p)&&(+p.y||+p.l)?[['Máy đầu',p.y,p.l],['Máy thứ 2 (50%)',p.y/2,p.l/2],['Máy thứ 3 (40%)',p.y*.4,p.l*.4]]:[];
  $('dBody').innerHTML=`<div class="dl-top"><img src="${esc(iconOf(p))}" alt=""><div><h3>${esc(p.name)}</h3>${p.sub?`<p style="font-weight:700">${esc(p.sub)}</p>`:''}<p class="ver">${esc(meta(p))}</p></div></div>${p.desc?`<p class="desc">${esc(p.desc)}</p>`:''}${p.page&&/^[\w-]+\/$/.test(p.page)?`<p><a class="btn pri" href="${esc(p.page)}">▶ Xem giới thiệu & video đầy đủ</a></p>`:''}${rows.length?`<table class="pt"><tr><td></td><td style="color:var(--mut)">1 năm / Vĩnh viễn</td></tr>${rows.map(r=>`<tr><td>${r[0]}</td><td>${+p.y?vnd(r[1]):'-'} / ${+p.l?vnd(r[2]):'-'}</td></tr>`).join('')}</table>`:'<p class="fr">Miễn phí</p>'}${p.extra?`<p style="color:var(--gold)">${esc(p.extra)}</p>`:''}<div class="btns">${okUrl(p.video)?`<a class="btn" href="${esc(p.video)}">▶ Xem video</a>`:''}${paid(p)?`<a class="btn pri" href="${ZALO}">Mua qua Zalo</a>`:`<a class="btn pri" href="${okUrl(p.dl)?esc(p.dl):ZALO}">Tải xuống</a>`}</div>`;
  $('dlg').showModal()}
 document.addEventListener('click',e=>{const b=e.target.closest('.det');if(b&&!b.closest('#prev')){const c=b.closest('[data-id]');if(c)openDetail(c.dataset.id)}});

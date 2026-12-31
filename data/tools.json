@@ -79,6 +79,38 @@
   "desc": "Trọn bộ 3 tool trả phí, kèm 1 máy dùng bản Export Pro miễn phí."
  },
  {
+  "id": "tkk-render",
+  "name": "TKK Render",
+  "cat": "su",
+  "sub": "AutoScene + Render AI",
+  "version": "2.11.24",
+  "req": "SketchUp 2021+",
+  "icon": "img/tkk-render.svg",
+  "y": 0,
+  "l": 0,
+  "contact": true,
+  "badge": "Sắp có",
+  "order": 40,
+  "desc": "Tự đặt camera, mặt cắt, Scene nội & ngoại thất (AutoScene) và Render AI: render khối trắng trên máy trước, duyệt rồi mới render màu (Gemini / ChatGPT, API Key nhiều hãng, ComfyUI).",
+  "version_file": ""
+ },
+ {
+  "id": "tkk-dc-suite",
+  "name": "TKK DC Suite",
+  "cat": "su",
+  "sub": "Bộ công cụ Dynamic Component",
+  "version": "1.53.6",
+  "req": "SketchUp 2021+",
+  "icon": "img/tkk-dc-suite.svg",
+  "y": 0,
+  "l": 0,
+  "contact": true,
+  "badge": "Sắp có",
+  "order": 45,
+  "desc": "Build DC (tạo DC từ Group, tự gắn thông số co kéo), Convert DC (mở khóa, xóa Info, dịch), Ghép DC (ghép DC lớn, chia cánh, kiểu hậu, hồi/nóc), DC Options, Check Dim.",
+  "version_file": ""
+ },
+ {
   "id": "tkk-dim",
   "name": "TKK Dim",
   "cat": "su",
