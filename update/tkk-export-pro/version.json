@@ -1,5 +1,5 @@
 {
   "version": "6.6",
-  "changelog": "1. Sửa lỗi bảng tiến trình bị trắng trong lúc tạo Scene\n2. Sửa lỗi bảng Export Pro bị co nhỏ sau khi tạo Scene",
+  "changelog": "1. Sửa lỗi bảng tiến trình bị trắng trong lúc tạo Scene\n2. Sửa lỗi bảng Export Pro bị co nhỏ sau khi tạo Scene\n3. Link hướng dẫn và website chuyển sang tkktool.vn",
   "download_url": "https://tkktool.vn/update/tkk_export_proV6.6.rbz"
 }
