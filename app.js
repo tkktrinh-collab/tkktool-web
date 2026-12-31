@@ -161,9 +161,12 @@ async function loadSheet(){if(!SHEET_CSV)return;try{const res=await fetch(SHEET_
 // Đọc thư mục update/<id>/version.json (file tải cố định cho tool tự cập nhật)
 async function loadUpdates(){const base=new URL('update/',location.href);await Promise.all(tools.map(async t=>{if(t.cat!=='su'||t.id==='combo-tkk')return;try{const r=await fetch(new URL(t.id+'/version.json',base),{cache:'no-store'});if(!r.ok)return;const v=await r.json();if(v.version)t.version=String(v.version);const fu=v.download_url||v.file;if(fu){const u=/^https?:\/\//i.test(fu)&&new URL(fu).host===location.host?fu:new URL(String(fu).split('/').pop(),new URL(t.id+'/',base)).href;const h=await fetch(u,{method:'HEAD',cache:'no-store'}).catch(()=>null);if(h&&h.ok)t.dl=u}const cl=String(v.changelog||v.notes||'').split('\n')[0].replace(/^\d+\.\s*/,'');if(cl)t.extra=t.extra||('Mới: '+(cl.length>70?cl.slice(0,68)+'…':cl))}catch(e){}}));render()}
 
+// Danh sách tool đăng qua trang Admin (data/tools.json). Có file này thì dùng thay DEFAULTS.
+async function loadData(){try{const r=await fetch('data/tools.json',{cache:'no-store'});if(!r.ok)return;const d=await r.json();if(Array.isArray(d)&&d.length){tools=d.filter(t=>t&&t.id&&t.name);render()}}catch(e){}}
+
 render();
 // Kết nối kho dữ liệu (chỉ có khi web chạy trên Claude)
-(async()=>{if(!window.claude||!claude.use){document.querySelectorAll('a[href="#quan-tri"]').forEach(a=>a.hidden=true);loadSheet().then(loadUpdates);return noAdmin()}
+(async()=>{if(!window.claude||!claude.use){document.querySelectorAll('a[href="#quan-tri"]').forEach(a=>a.href='admin/');loadData().then(loadSheet).then(loadUpdates);return noAdmin()}
  db=await claude.use('db');if(!db)return noAdmin();
  const t=setTimeout(()=>{},10000);
  db.collection('tools').onSnapshot(snap=>{clearTimeout(t);if(snap.empty&&snap.metadata.fromCache)return;const list=snap.docs.map(d=>({...d.data(),id:d.id}));tools=list.length?list:DEFAULTS.slice();render()},()=>{});
