@@ -1,5 +1,5 @@
 {
-  "version": "2.4",
-  "changelog": "1. Kích hoạt cần nhập email, dùng để xác nhận khi bạn chuyển sang máy khác\n2. Tự chuyển bản quyền sang máy mới bằng mã xác nhận gửi qua email\n3. Tool kích hoạt bằng mã máy: hiện số máy đang dùng, Thoát tài khoản để dùng trên máy khác\n4. Sửa lỗi hộp chọn file .rbz mở chồng nhiều lần\n5. Cập nhật tool xong sẽ nhắc khởi động lại SketchUp, không hiện lại nút Cập nhật\n6. Tải và cập nhật tool nhanh hơn nhiều, có hiện phần trăm tải, tự thử lại khi mạng lỗi",
-  "download_url": "https://tkktool.vn/update/tkk_centerV2.4.rbz"
+  "version": "2.5",
+  "changelog": "1. Sửa lỗi mục \"Tool mới từ TKK\" không đọc được danh mục",
+  "download_url": "https://tkktool.vn/update/tkk_centerV2.5.rbz"
 }
