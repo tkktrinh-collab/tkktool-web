@@ -1,0 +1,67 @@
+{
+  "tools": [
+    {
+      "id": "full",
+      "name": "TKK Export Pro",
+      "version_file": "versionexportpro.txt",
+      "free": false,
+      "desc": "Xuất bản vẽ kỹ thuật nội thất: Auto Multi-Scenes, dàn trang, xuất PDF / LayOut / AutoCAD. Dùng thử 7 ngày."
+    },
+    {
+      "id": "1click",
+      "name": "TKK Export 1Click",
+      "version_file": "versionexport1click.txt",
+      "free": false,
+      "desc": "Xuất nhanh bản vẽ tủ chỉ với 1 click. Dùng thử 7 ngày."
+    },
+    {
+      "id": "lego",
+      "name": "TKK Lego",
+      "version_file": "versionlego.txt",
+      "free": false,
+      "desc": "Bản vẽ lắp ráp, scene tách rời tấm, bóng số và bảng chi tiết. Dùng thử 7 ngày."
+    },
+    {
+      "id": "dim",
+      "name": "TKK Dim",
+      "version_file": "versiontkkdim.txt",
+      "free": true,
+      "desc": "Dim Ray, Dim Continue, Auto Dim Tổng/Lớp/Cạnh, Dim cung - R - Ø - góc kiểu AutoCAD."
+    },
+    {
+      "id": "tools",
+      "name": "TKK Tools",
+      "version_file": "versiontkktool.txt",
+      "free": true,
+      "desc": "Xoay trục X/Y/Z, Scale, Push Block, Xóa sâu, Xóa All, Quản lý Layer, TKK Axis (nắn trục)."
+    },
+    {
+      "id": "paint",
+      "name": "TKK Paint",
+      "version_file": "versiontkkpaint.txt",
+      "free": true,
+      "desc": "Đổ màu xuyên group, thay vật liệu 2 click, chọn khối cùng / khác vật liệu."
+    },
+    {
+      "id": "solidcut",
+      "name": "TKK Solid Cut",
+      "version_file": "versiontkksolidcut.txt",
+      "free": true,
+      "desc": "Ghép và tách khối, cắt bằng khối dao hoặc theo đường vẽ và đường có sẵn."
+    },
+    {
+      "id": "stretch",
+      "name": "TKK Stretch",
+      "version_file": "versiontkkstretch.txt",
+      "free": true,
+      "desc": "Dịch chuyển tấm, tự co kéo các tấm liên kết."
+    },
+    {
+      "id": "reset",
+      "name": "TKK Reset",
+      "version_file": "versiontkkreset.txt",
+      "free": true,
+      "desc": "Khôi phục tấm gỗ, làm mềm đường cong."
+    }
+  ]
+}
