@@ -1,5 +1,5 @@
 {
-  "version": "2.5",
-  "changelog": "1. Sửa lỗi mục \"Tool mới từ TKK\" không đọc được danh mục",
-  "download_url": "https://tkktool.vn/update/tkk_centerV2.5.rbz"
+  "version": "2.6",
+  "changelog": "1. Sửa lỗi icon của các tool bị xếp dọc trong cửa sổ TKK Center",
+  "download_url": "https://tkktool.vn/update/tkk_centerV2.6.rbz"
 }
