@@ -83,7 +83,7 @@
   "name": "TKK Render",
   "cat": "su",
   "sub": "AutoScene + Render AI",
-  "version": "2.11.24",
+  "version": "2.11.25",
   "req": "SketchUp 2021+",
   "icon": "img/tkk-render.svg",
   "y": 0,
@@ -92,7 +92,11 @@
   "badge": "Sắp có",
   "order": 40,
   "desc": "Tự đặt camera, mặt cắt, Scene nội & ngoại thất (AutoScene) và Render AI: render khối trắng trên máy trước, duyệt rồi mới render màu (Gemini / ChatGPT, API Key nhiều hãng, ComfyUI).",
-  "version_file": ""
+  "version_file": "versiontkkrender.txt",
+  "video": "",
+  "page": "tkk-render/",
+  "dl": "https://tkktool.vn/update/tkk_renderV2.11.25.rbz",
+  "images": []
  },
  {
   "id": "tkk-dc-suite",
