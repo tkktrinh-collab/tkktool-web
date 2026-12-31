@@ -140,11 +140,19 @@
   "name": "TKK Tools",
   "cat": "su",
   "sub": "Thanh công cụ TKK",
-  "version": "1.0",
+  "version": "1.9",
   "req": "SketchUp 2021+",
   "icon": "img/tkk-tools.svg",
   "order": 100,
-  "desc": ""
+  "desc": "",
+  "y": 0,
+  "l": 0,
+  "badge": "",
+  "video": "",
+  "page": "tkk-tools/",
+  "dl": "https://tkktool.vn/update/tkk_toolsV1.9.rbz",
+  "version_file": "versiontkktool.txt",
+  "images": []
  },
  {
   "id": "tkk-do-nha",

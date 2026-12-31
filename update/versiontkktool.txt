@@ -1,0 +1,5 @@
+{
+  "version": "1.9",
+  "changelog": "1. Xoay X/Y/Z: bỏ hộp kính vị trí cũ và vòng tròn chia độ, xoay gọn hơn.\n2. Push TKK: rê chuột là khối được đẩy thật và hiện kết quả ngay như Push gốc; dùng được cả khi đang ở trong Group; Enter hoặc Space kết thúc lệnh ngay.\n3. Scale TKK: xem trước hình đang co giãn theo chuột; Ctrl + -1 lật đối xứng tại chỗ dễ dùng hơn.\n4. Dọn rác (FixIt 101): chỉ xử lý Group đang chọn, nhẹ máy hơn.",
+  "download_url": "https://tkktool.vn/update/tkk_toolsV1.9.rbz"
+}
